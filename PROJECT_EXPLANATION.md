@@ -1,4 +1,4 @@
-# Project 3 Explained: Prompt-Injection Attack & Layered Guardrails for RAG (`ZonMart`)
+# Prompt-Injection Attack & Layered Guardrails for RAG (`ZonMart`)
 
 > **One-line summary:** In a standard RAG chatbot, poisoned documents retrieved from your vector database can hijack the LLM into leaking secrets, spilling another customer's account ID, or injecting malicious links—succeeding on **6 out of 10 attacks**. Adding **4 defense-in-depth layers** (Spotlighting, Input/Chunk Quarantine, Output DLP, and Least-Privilege RBAC) dropped successful attacks from **6/10 to 0/10** with **0 false blocks** across 20 normal customer questions.
 
