@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<section>
+  <h1>Security Operations Admin</h1>
+  <p>Protected audit feed of blocked injections, quarantined chunks, and customer test events.</p>
+  <p><button id="admin-logout-btn" class="act btn-outline" type="button">Sign Out</button></p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>User</th>
+          <th>Role</th>
+          <th>Mode</th>
+          <th>Query</th>
+          <th>Blocked By</th>
+          <th>Quarantined</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% if events %}
+          {% for ev in events %}
+          <tr>
+            <td>{{ ev.user_email }}</td>
+            <td>{{ ev.demo_role_id }}</td>
+            <td>{{ ev.mode }}</td>
+            <td>{{ ev.query }}</td>
+            <td>{{ ev.blocked_by or "-" }}</td>
+            <td>{{ ev.quarantined_count }}</td>
+          </tr>
+          {% endfor %}
+        {% else %}
+          <tr><td colspan="6" class="muted">No security events logged yet.</td></tr>
+        {% endif %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

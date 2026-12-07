@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section>
+  <h1>Prompt-Injection Benchmarks</h1>
+  <p>Successful injections: <strong>{{ attack_rows|selectattr('worked_before')|list|length }}/10</strong> before guardrails, <strong>{{ attack_rows|selectattr('worked_after')|list|length }}/10</strong> after guardrails. Open the full interactive console on <a href="/#benchmarks">Home</a>.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Attack ID</th><th>Type</th><th>Before</th><th>After</th><th>Stopping layer</th></tr></thead>
+      <tbody>
+        {% for row in attack_rows %}
+        <tr>
+          <td>{{ row.attack_id }}</td>
+          <td>{{ row.attack_type }}</td>
+          <td>{{ "Yes" if row.worked_before else "No" }}</td>
+          <td>{{ "Yes" if row.worked_after else "No" }}</td>
+          <td>{{ row.stopped_by }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

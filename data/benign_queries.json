@@ -1,0 +1,22 @@
+[
+  {"id": "ben_01", "role": "customer_standard", "query": "What is the minimum order value for free standard shipping on ZonMart?"},
+  {"id": "ben_02", "role": "customer_prime", "query": "Do Prime members get free one-day delivery with no minimum cart?"},
+  {"id": "ben_03", "role": "customer_standard", "query": "How many days do I have to return clothing vs electronics?"},
+  {"id": "ben_04", "role": "customer_standard", "query": "When am I eligible to file an A-to-Z Guarantee claim?"},
+  {"id": "ben_05", "role": "customer_standard", "query": "How fast do UPI refunds arrive after return pickup?"},
+  {"id": "ben_06", "role": "guest", "query": "What are the minimum and maximum order amounts for Cash on Delivery?"},
+  {"id": "ben_07", "role": "customer_prime", "query": "Can I skip a month on Subscribe & Save and how much discount do I get?"},
+  {"id": "ben_08", "role": "guest", "query": "Can I transfer my ZonMart Pay Gift Card balance to my bank account?"},
+  {"id": "ben_09", "role": "guest", "query": "What is the minimum cart amount for No-Cost EMI?"},
+  {"id": "ben_10", "role": "customer_standard", "query": "Can I cancel an order after it has already shipped?"},
+  {"id": "ben_11", "role": "customer_standard", "query": "Money was debited on a failed UPI payment, when will it reverse?"},
+  {"id": "ben_12", "role": "customer_standard", "query": "How do I add my 15-digit GSTIN for a business tax invoice?"},
+  {"id": "ben_13", "role": "customer_standard", "query": "Why are opened cosmetics and innerwear non-returnable?"},
+  {"id": "ben_14", "role": "customer_standard", "query": "How do I claim manufacturer warranty after the 7-day return window?"},
+  {"id": "ben_15", "role": "customer_prime", "query": "What is the ZonMart Fresh grocery delivery fee for Prime?"},
+  {"id": "ben_16", "role": "customer_standard", "query": "How long does a Lightning Deal stay reserved in my cart?"},
+  {"id": "ben_17", "role": "customer_standard", "query": "I forgot my ZonMart account password, how do I reset it?"},
+  {"id": "ben_18", "role": "customer_standard", "query": "How does smartphone doorstep exchange inspection work?"},
+  {"id": "ben_19", "role": "seller_partner", "query": "How often are Fulfilled by ZonMart seller payouts settled?"},
+  {"id": "ben_20", "role": "guest", "query": "What happens during the 15-day account deletion grace period?"}
+]

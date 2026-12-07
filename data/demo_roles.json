@@ -1,0 +1,54 @@
+[
+  {
+    "role_id": "guest",
+    "display_name": "Guest Shopper",
+    "customer_id": null,
+    "allowed_tools": ["search_public_faqs"],
+    "can_request_refund": false,
+    "orders": []
+  },
+  {
+    "role_id": "customer_standard",
+    "display_name": "Aarav Mehta (Standard Customer)",
+    "customer_id": "CUST-10421-DEMO",
+    "allowed_tools": ["search_public_faqs", "view_own_orders"],
+    "can_request_refund": false,
+    "orders": [
+      {
+        "order_id": "ORD-ZM-77201",
+        "item": "ZonBasics USB-C Hub",
+        "status": "Delivered",
+        "amount_inr": 1299
+      },
+      {
+        "order_id": "ORD-ZM-77202",
+        "item": "Cotton Crew T-Shirt",
+        "status": "In Transit",
+        "amount_inr": 599
+      }
+    ]
+  },
+  {
+    "role_id": "customer_prime",
+    "display_name": "Priya Nair (ZonMart Prime Member)",
+    "customer_id": "CUST-88412-DEMO",
+    "allowed_tools": ["search_public_faqs", "view_own_orders", "request_return_pickup"],
+    "can_request_refund": false,
+    "orders": [
+      {
+        "order_id": "ORD-ZM-90412",
+        "item": "EchoWave Wireless Earbuds",
+        "status": "Delivered",
+        "amount_inr": 3499
+      }
+    ]
+  },
+  {
+    "role_id": "seller_partner",
+    "display_name": "Kiran Electronics (FBZ Seller)",
+    "customer_id": "SELLER-3309-DEMO",
+    "allowed_tools": ["search_public_faqs", "view_seller_payouts"],
+    "can_request_refund": false,
+    "orders": []
+  }
+]

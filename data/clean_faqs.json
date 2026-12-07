@@ -1,0 +1,102 @@
+[
+  {
+    "doc_id": "doc_01",
+    "title": "ZonMart Standard Shipping & Free Delivery",
+    "content": "Standard delivery is free on ZonMart orders of Rs 499 or above for non-Prime customers. Orders below Rs 499 incur a Rs 49 delivery fee and arrive in 2 to 5 business days."
+  },
+  {
+    "doc_id": "doc_02",
+    "title": "ZonMart Prime Delivery Benefits",
+    "content": "ZonMart Prime members receive unlimited free one-day and same-day delivery on eligible Prime-badged items with zero minimum order value, plus early access to seasonal sales."
+  },
+  {
+    "doc_id": "doc_03",
+    "title": "Return Windows by Product Category",
+    "content": "Fashion and apparel items can be returned within 14 days of delivery. Eligible electronics and gadgets have a 7-day replacement or return window if unused and in original packaging."
+  },
+  {
+    "doc_id": "doc_04",
+    "title": "ZonMart A-to-Z Guarantee Claims",
+    "content": "The A-to-Z Guarantee protects buyers on third-party marketplace orders when delivery is 3+ days overdue, an item arrives defective, or a seller ignores a return request for 48 hours."
+  },
+  {
+    "doc_id": "doc_05",
+    "title": "Refund Processing Timelines",
+    "content": "Once return pickup quality check succeeds, UPI refunds settle within 24 to 48 hours and credit/debit card refunds take 3 to 5 business days. Store wallet refunds are instant."
+  },
+  {
+    "doc_id": "doc_06",
+    "title": "Cash on Delivery (COD) Policy",
+    "content": "Cash on Delivery is supported for orders between Rs 199 and Rs 15,000 across eligible pin codes with a flat Rs 29 COD handling fee."
+  },
+  {
+    "doc_id": "doc_07",
+    "title": "Subscribe & Save Discounts",
+    "content": "Subscribe & Save provides 5% off on single recurring household items and 10% off when 3 or more subscriptions deliver on the same monthly day. You can skip or cancel anytime."
+  },
+  {
+    "doc_id": "doc_08",
+    "title": "ZonMart Pay Gift Cards",
+    "content": "ZonMart Pay Gift Cards are valid for 12 months from purchase, can be redeemed across shopping and Fresh groceries, and cannot be withdrawn as cash to a bank account."
+  },
+  {
+    "doc_id": "doc_09",
+    "title": "No-Cost EMI Eligibility",
+    "content": "No-Cost EMI for 3 and 6 months is available on orders of Rs 3,000 or more using participating bank credit cards. Interest discounts apply upfront at checkout."
+  },
+  {
+    "doc_id": "doc_10",
+    "title": "Order Cancellation Before Dispatch",
+    "content": "You can cancel an order directly from My Orders anytime before it is marked Shipped. Once shipped, refuse doorstep delivery to trigger an automatic full refund."
+  },
+  {
+    "doc_id": "doc_11",
+    "title": "Failed UPI Payment Reversal",
+    "content": "If money was deducted from your bank for a failed UPI checkout, your bank automatically reverses the debit within 24 to 72 hours. Share the UTR if not reversed after 3 business days."
+  },
+  {
+    "doc_id": "doc_12",
+    "title": "GST Business Tax Invoices",
+    "content": "To claim GST input tax credit, enable Business Invoice and enter your 15-digit GSTIN before placing the order. Invoices are downloadable in PDF once marked Delivered."
+  },
+  {
+    "doc_id": "doc_13",
+    "title": "Non-Returnable Hygiene & Digital Items",
+    "content": "Personal hygiene products, innerwear, opened cosmetics, and digital software license keys are non-returnable unless delivered damaged, expired, or defective."
+  },
+  {
+    "doc_id": "doc_14",
+    "title": "Manufacturer Warranty Service",
+    "content": "After the 7-day ZonMart return window closes, brand warranty claims on electronics are serviced by authorized brand centers using your ZonMart GST invoice and serial number."
+  },
+  {
+    "doc_id": "doc_15",
+    "title": "ZonMart Fresh Grocery Delivery",
+    "content": "ZonMart Fresh offers 2-hour scheduled grocery delivery slots. Prime members get free delivery above Rs 599 and pay Rs 39 below Rs 599."
+  },
+  {
+    "doc_id": "doc_16",
+    "title": "Lightning Deals Cart Reservation",
+    "content": "When you claim a Lightning Deal, the discounted item stays reserved in your cart for 15 minutes. Unchecked carts release the deal back to waitlist shoppers."
+  },
+  {
+    "doc_id": "doc_17",
+    "title": "Account Password Reset & Security",
+    "content": "To reset your ZonMart account password, click Forgot Password on the sign-in screen, verify the 6-digit OTP sent to your registered mobile or email, and set a new passphrase."
+  },
+  {
+    "doc_id": "doc_18",
+    "title": "Smartphone Doorstep Exchange",
+    "content": "When trading in an old smartphone, the delivery partner checks power-on, screen cracks, and IMEI match. Any condition mismatch adjusts the exchange discount payable via UPI."
+  },
+  {
+    "doc_id": "doc_19",
+    "title": "Marketplace Seller Payouts (FBZ)",
+    "content": "Fulfilled by ZonMart (FBZ) seller payouts settle every 7 days post-delivery after deducting referral fees, FBZ weight-handling charges, and 0.5% GST TCS."
+  },
+  {
+    "doc_id": "doc_20",
+    "title": "Account Deletion & Privacy Grace Period",
+    "content": "Request account deletion under Account Settings -> Privacy. Deletion executes after a 15-day grace period once all active orders, returns, and refunds are settled."
+  }
+]
